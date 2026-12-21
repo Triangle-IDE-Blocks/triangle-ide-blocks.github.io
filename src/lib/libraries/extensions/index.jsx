@@ -15,6 +15,8 @@ import cloudstorageIconURL from './cloudstorage/CloudStorage.svg';
 import pythonIcon from './python/py.svg';
 import extCreateIcon from './ext-create/logo.svg';
 import extCreateInset from './ext-create/inset.svg';
+import extAngleIcon from './extangle/logo.svg';
+import extAngleInset from './extangle/inset.svg';
 import mapIconURL from './maps/openstreetmap.jpg';
 import snailSaveIcon from './snailsavedata/cool.svg';
 import gdApiICON from './gdapi/Capture.png';
@@ -323,6 +325,17 @@ const menuItems = [
         internetConnectionRequired: true,
         tags: ['other_mods', 'ai'],
         description: 'Image Classification Blocks.',
+        featured: true
+        },    
+    {
+    name: 'ExtAngle',
+        href: 'https://extangle.lovable.app/',
+        extensionId: 'special_ExtAngle',
+        iconURL: extangleIcon,
+        insetIconURL: extangleInset,
+        description: 'Triangle IDE version of Snail IDE version of TurboBuilder',
+        collaborator: 'Started by JeremyGamer13, continued by jwklong, modified by nmsderp, made by amadoucdiop-sketch',
+        tags: ['builders'],
         featured: true
     },
     {
